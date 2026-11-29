@@ -13,6 +13,12 @@ html::-webkit-scrollbar {
     overflow-x: clip;
 }
 
+.page-hidden .running-text-track,
+.page-hidden .dest-route-marquee-text,
+.page-hidden .rute-paket-track {
+    animation-play-state: paused;
+}
+
 .container-nav {
     position: absolute;
     top: 0;
@@ -32,6 +38,88 @@ html::-webkit-scrollbar {
     backdrop-filter: blur(4px);
     border: 2px solid;
     border-color: rgba(255, 255, 255, 0.3);
+}
+
+.running-text {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 38px;
+    overflow: hidden;
+    background: rgba(21, 40, 71, 0.92);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.running-text-label {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 9px;
+    height: 100%;
+    padding: 0 20px;
+    background: var(--color-accent-orange);
+    color: #152847;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.running-text-window {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.running-text-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: running-text-slide 32s linear infinite;
+    will-change: transform;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.running-text-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 18px;
+    padding-right: 28px;
+}
+
+.running-text-group > .fa-grip-lines-vertical {
+    color: var(--color-accent-orange);
+    font-size: 13px;
+}
+
+.running-text-group span .fa-angle-right {
+    margin: 0 3px;
+    color: #ffffff;
+    font-size: 9px;
+}
+
+@keyframes running-text-slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .running-text-track { animation: none; }
+    .running-text-group + .running-text-group { display: none; }
+    .dest-route-marquee .dest-route-marquee-text,
+    .rute-paket-track { animation: none; }
+    .dest-route-marquee .dest-route-marquee-text + .dest-route-marquee-text,
+    .rute-paket-line + .rute-paket-line { display: none; }
+}
+
+@media (max-width: 575px) {
+    .running-text-label { padding: 0 12px; font-size: 10px; }
+    .running-text-track { font-size: 12px; }
+    .running-text-group { gap: 12px; padding-right: 20px; }
 }
 
 .image-navbar {
@@ -313,13 +401,9 @@ html::-webkit-scrollbar {
 
 .destinasi-section .destSwiper {
     margin-top: -40px;
-    overflow: visible;
-    padding: 40px 40px 48px;
+    overflow: hidden;
+    padding: 40px 0 48px;
     background-color: #ffffff;
-}
-
-.destinasi-section .destSwiper .swiper-slide:not(.swiper-slide-visible) {
-    visibility: hidden;
 }
 
 .destSwiper .swiper-slide {
@@ -354,6 +438,12 @@ html::-webkit-scrollbar {
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s ease;
+}
+
+.dest-image-link {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .destinasi-card:hover .dest-image {
@@ -393,6 +483,35 @@ html::-webkit-scrollbar {
     font-size: 16px;
     line-height: 1.6;
     margin: 0;
+}
+
+.dest-route-marquee {
+    display: flex;
+    overflow: hidden;
+    gap: 28px;
+    margin: 8px 0 0;
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.dest-route-marquee .dest-route-marquee-text {
+    flex: 0 0 auto;
+    animation: running-text-slide 18s linear infinite;
+    will-change: transform;
+}
+
+.dest-route-marquee i {
+    margin: 0 6px;
+    font-size: 10px;
+}
+
+.dest-route-marquee .dest-route-marquee-text + .dest-route-marquee-text {
+    margin-left: -28px;
 }
 
 .dest-harga {
@@ -481,8 +600,53 @@ html::-webkit-scrollbar {
     color: #475569;
 }
 
+.pemilih-paket .running-text {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 1;
+}
+
+.rute-paket-modal {
+    height: 18px;
+    overflow: hidden;
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: nowrap;
+}
+
+.rute-paket-track {
+    display: flex;
+    width: max-content;
+    animation: running-text-slide 18s linear infinite;
+    will-change: transform;
+}
+
+.rute-paket-line {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 7px;
+    padding-right: 28px;
+}
+
+.rute-paket-line i {
+    color: #64748b;
+    font-size: 10px;
+}
+
 .modal-invoice .modal-dialog {
     max-width: 580px;
+}
+
+.modal-pemesanan .modal-dialog {
+    max-width: 1200px;
+}
+
+.modal-pemesanan.detail-pemesanan-terbuka .modal-dialog {
+    max-width: 560px;
 }
 
 .ticket-card {
@@ -625,7 +789,7 @@ html::-webkit-scrollbar {
     border-top: 1px dashed #cbd5e1;
 }
 
-.ticket-fare > div {
+.ticket-fare-item {
     display: flex;
     justify-content: space-between;
     gap: 12px;
@@ -634,7 +798,7 @@ html::-webkit-scrollbar {
     font-size: 13px;
 }
 
-.ticket-fare > div strong {
+.ticket-fare-item > strong {
     color: #1e293b;
 }
 
@@ -672,10 +836,8 @@ html::-webkit-scrollbar {
 }
 
 .paket-swiper {
-    --swiper-navigation-color: #152847;
-    --swiper-navigation-size: 28px;
     --swiper-pagination-color: #152847;
-    padding: 8px 32px 0;
+    padding: 8px 0 0;
 }
 
 .pemilih-paket .paket-pagination {
@@ -688,6 +850,8 @@ html::-webkit-scrollbar {
 }
 
 .kartu-paket-modal {
+    display: flex;
+    flex-direction: column;
     height: 100%;
     overflow: hidden;
     border: 1px solid rgba(21, 40, 71, 0.12);
@@ -697,12 +861,16 @@ html::-webkit-scrollbar {
 
 .gambar-paket-modal {
     display: block;
+    flex-shrink: 0;
     width: 100%;
     height: 240px;
     object-fit: cover;
 }
 
 .isi-paket-modal {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding: 16px;
 }
 
@@ -719,14 +887,30 @@ html::-webkit-scrollbar {
 }
 
 .harga-paket-modal {
+    display: flex;
+    flex-direction: column;
+    min-height: 48px;
     margin-bottom: 16px;
     color: #152847;
     font-size: 18px;
     font-weight: 700;
 }
 
+.harga-asli-paket-modal {
+    display: block;
+    min-height: 21px;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.harga-utama-paket-modal {
+    display: block;
+}
+
 .pilih-paket-modal {
     width: 100%;
+    margin-top: auto;
     border-color: #152847;
     background-color: #152847;
 }
@@ -843,47 +1027,21 @@ html::-webkit-scrollbar {
     overflow-wrap: anywhere;
 }
 
-.dest-image-link {
-    position: relative;
-    display: block;
-    width: 100%;
-    height: 100%;
+.dest-detail-button {
+    margin: 12px 0 0;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: #152847;
+    font-size: 12px;
+    transition: color 0.25s ease;
 }
 
-.dest-image-link::after {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    height: 40%;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent);
-    content: "";
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.2s ease;
-}
-
-.dest-image-cta {
-    position: absolute;
-    right: 14px;
-    bottom: 14px;
-    z-index: 1;
-    padding: 8px 14px;
-    border-radius: 50px;
-    background-color: rgba(21, 40, 71, 0.9);
-    color: #fff;
-    font-size: 14px;
-    font-weight: 600;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.dest-image-link:hover .dest-image-cta {
-    background-color: var(--color-accent-orange);
-    transform: translateY(-8px);
-}
-
-.dest-image-link:hover::after {
-    opacity: 1;
+.dest-button.dest-detail-button:hover,
+.dest-button.dest-detail-button:focus-visible {
+    border-color: transparent;
+    background: transparent;
+    color: var(--color-accent-orange);
 }
 
 .detail-destinasi {
@@ -932,6 +1090,29 @@ html::-webkit-scrollbar {
 .detail-durasi, .detail-itinerary-description {
     color: #475569;
     line-height: 1.7;
+}
+
+.detail-harga {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    margin: 12px 0 0;
+    color: #152847;
+}
+
+.detail-harga-asli {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.detail-harga-sekarang {
+    font-size: 24px;
+}
+
+.detail-harga > span {
+    color: #64748b;
+    font-size: 14px;
 }
 
 .detail-pilih-paket {
@@ -1155,11 +1336,6 @@ html::-webkit-scrollbar {
         padding: 64px 0;
     }
 
-    .destinasi-section .destSwiper {
-        padding-right: 16px;
-        padding-left: 16px;
-    }
-
     .dest-location {
         top: 14px;
         bottom: auto;
@@ -1170,7 +1346,7 @@ html::-webkit-scrollbar {
         align-items: flex-start;
     }
 
-    .tentang-kami-section {
+    .tentang-kami {
         padding: 64px 0;
     }
 
@@ -1197,10 +1373,6 @@ html::-webkit-scrollbar {
     .values-grid {
         grid-template-columns: 1fr;
     }
-    .container-website {
-        padding: 0 12px;
-    }
-
     .navbar {
         margin: 12px auto;
     }
@@ -1214,19 +1386,20 @@ html::-webkit-scrollbar {
     }
 
     .hero-buttons {
-        flex-wrap: nowrap;
+        flex-wrap: wrap;
         gap: 8px;
         margin-top: 20px;
     }
 
     .button-hero, .button-hero-2 {
-        flex: 1;
+        flex: 1 1 150px;
+        min-width: 0;
         padding: 10px 8px;
         font-size: 13px;
         text-align: center;
-        white-space: nowrap;
+        white-space: normal;
     }
-    
+
     .detail-destinasi {
         width: calc(100% - 24px);
         margin: 20px auto;
@@ -1278,6 +1451,16 @@ html::-webkit-scrollbar {
 @media print {
     body * {
         visibility: hidden !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .dest-route-marquee .dest-route-marquee-text {
+            animation: none;
+        }
+
+        .dest-route-marquee .dest-route-marquee-text + .dest-route-marquee-text {
+            display: none;
+        }
     }
 
     .invoice, .invoice * {

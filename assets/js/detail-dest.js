@@ -4,6 +4,8 @@ const destinations = {
         location: "Bali",
         image: "assets/images/bali-monument.jpg",
         duration: "3 Hari 2 Malam",
+        originalPrice: 3500000,
+        price: 2450000,
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – PESONA BALI SELATAN – JIMBARAN",
@@ -36,6 +38,7 @@ const destinations = {
         location: "Papua Barat Daya",
         image: "assets/images/raja-ampat-beach.jpg",
         duration: "2 Hari 1 Malam",
+        price: 1350000,
         itinerary: [
             {
                 title: "Hari 1: SORONG – WAISAI – PIAYNEMO – YENBUBA",
@@ -64,6 +67,8 @@ const destinations = {
         location: "Jawa Timur",
         image: "assets/images/bromo-sunrise.jpg",
         duration: "4 Hari 3 Malam",
+        originalPrice: 5750000,
+        price: 4800000,
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – KOTA WISATA BATU",
@@ -101,6 +106,7 @@ const destinations = {
         location: "Nusa Tenggara Timur",
         image: "assets/images/labuan-bajo-beach.jpg",
         duration: "3 Hari 2 Malam",
+        price: 3950000,
         itinerary: [
             {
                 title: "Hari 1: PULAU KELOR – MANJARITE – PULAU KALONG",
@@ -128,6 +134,175 @@ const destinations = {
         ],
         includesNote: "Umumnya belum termasuk tiket masuk Taman Nasional Komodo dan retribusi ranger yang dibayarkan langsung sesuai kategori wisatawan.",
     },
+    yogyakarta: {
+        name: "Yogyakarta",
+        location: "Daerah Istimewa Yogyakarta",
+        image: "assets/images/yogyakarta-prambanan-temple.jpg",
+        duration: "3 Hari 2 Malam",
+        price: 3200000,
+        itinerary: [
+            {
+                title: "Hari 1: KEDATANGAN – BOROBUDUR – KAMPUNG WISATA",
+                image: "assets/images/day-1-yogyakarta.jpg",
+                description: "Setibanya Anda di Stasiun Tugu atau Bandara Internasional Yogyakarta, Anda akan disambut langsung oleh tim kami dan diajak menempuh perjalanan menuju kawasan Magelang untuk mengunjungi kemegahan Candi Borobudur yang telah diakui sebagai situs warisan budaya dunia. Di sini, Anda diajak menyusuri lorong-lorong relief batu bersejarah yang menceritakan ajaran kehidupan sambil menikmati panorama perbukitan Menoreh yang hijau dari pelataran stupa tertinggi. Perjalanan dilanjutkan dengan singgah di Candi Mendut yang menyimpan arca Buddha kuno dalam suasana taman yang teduh dan tenang. Menjelang sore hari, Anda diajak merasakan keramahan lokal di kawasan desa wisata dengan suasana pedesaan yang asri sebelum akhirnya diantar menuju hotel di pusat Kota Yogyakarta untuk proses check-in dan bermalam.",
+            },
+            {
+                title: "Hari 2: PRAMBANAN – RATU BOKO – MALIOBORO",
+                image: "assets/images/day-2-yogyakarta.jpg",
+                description: "Setelah menikmati sarapan pagi di hotel, perjalanan hari kedua dimulai dengan mengunjungi kompleks Candi Prambanan, mahakarya arsitektur Hindu terbesar di Indonesia yang menjulang anggun dan menyimpan kisah legenda Roro Jonggrang serta epos Ramayana. Dari Prambanan, Anda diajak bergeser ke Keraton Ratu Boko yang berdiri megah di atas dataran tinggi berbukit, di mana Anda dapat melewati gerbang batu ikonik sekaligus menyaksikan pemandangan lanskap Yogyakarta dari ketinggian. Pada sore hingga malam hari, Anda diantar menuju jantung keramaian kota di kawasan Jalan Malioboro, tempat Anda memiliki waktu bebas untuk berjalan santai di bawah lampu jalan klasik, berbelanja kerajinan tangan, serta mencicipi kuliner legendaris seperti gudeg atau kopi joss di angkringan sebelum kembali ke hotel untuk beristirahat.",
+            },
+            {
+                title: "Hari 3: KERATON – TAMANSARI – KEPULANGAN",
+                image: "assets/images/day-3-yogyakarta.jfif",
+                description: "Setelah sarapan dan proses check-out dari hotel, Anda diajak menyelami akar budaya Jawa dengan mengunjungi Keraton Ngayogyakarta Hadiningrat yang masih berfungsi sebagai pusat kebudayaan dan tempat tinggal resmi keluarga Kesultanan Yogyakarta. Tak jauh dari area keraton, perjalanan berlanjut menuju Istana Air Tamansari yang memukau dengan arsitektur kolam pemandian kerajaan kuno, lorong bawah tanah, serta sudut-sudut bangunan bersejarah yang fotogenik. Sebelum rangkaian liburan berakhir, Anda diberi kesempatan singgah di pusat oleh-oleh khas untuk berburu bakpia pathok hangat dan kain batik pilihan, lalu diantar menuju stasiun atau bandara sesuai jadwal keberangkatan pulang Anda.",
+            },
+        ],
+        includes: [
+            "Transportasi wisata pribadi ber-AC selama perjalanan sesuai jadwal (termasuk BBM dan parkir).",
+            "Penjemputan dan pengantaran dari/ke stasiun atau bandara di Yogyakarta.",
+            "Akomodasi hotel pilihan selama 2 malam (sekamar berdua) termasuk sarapan pagi.",
+            "Pemandu lokal berpengalaman serta tiket masuk Candi Borobudur, Candi Mendut, Prambanan, Ratu Boko, Keraton, dan Tamansari sesuai jadwal.",
+            "Air mineral harian selama tur dan bantuan dokumentasi perjalanan.",
+        ],
+    },
+    lombok: {
+        name: "Lombok",
+        location: "Nusa Tenggara Barat",
+        image: "assets/images/mount-lombok.jpg",
+        duration: "4 Hari 3 Malam",
+        originalPrice: 3500000,
+        price: 2800000,
+        itinerary: [
+            {
+                title: "Hari 1: KEDATANGAN – PANTAI KUTA – MANDALIKA",
+                image: "assets/images/day-1-lombok.jfif",
+                description: "Setibanya Anda di Bandara Internasional Zainuddin Abdul Madjid Lombok, Anda akan disambut oleh pemandu kami dan langsung diantar menyusuri pesisir selatan pulau menuju kawasan Pantai Kuta Mandalika. Pantai ini terkenal dengan garis pantainya yang luas, air laut biru jernih, serta butiran pasir putihnya yang bulat menyerupai biji merica. Menjelang sore hari, Anda diajak mendaki ringan menyusuri jalur hijau Bukit Merese untuk menyaksikan panorama teluk-teluk indah yang membentang di sepanjang pesisir selatan dengan latar matahari terbenam yang dramatis. Setelah puas mengabadikan momen senja, Anda diantar menuju hotel di kawasan Kuta Lombok untuk proses check-in dan bermalam.",
+            },
+            {
+                title: "Hari 2: DESA SADE – TANJUNG AAN – PANTAI SELONG BELANAK",
+                image: "assets/images/day-2-lombok.jfif",
+                description: "Setelah sarapan di hotel, Anda diajak mengenal lebih dekat kekayaan budaya lokal dengan mengunjungi Desa Adat Sade, perkampungan tradisional Suku Sasak yang masih mempertahankan rumah beratap alang-alang dan lantai tanah liat hingga kini. Perjalanan kemudian berlanjut menuju Pantai Tanjung Aan yang memanjakan mata dengan hamparan pasir lembut dan perairan biru kehijauan yang tenang di antara dua bukit. Pada sore hari, Anda diajak bergeser ke Pantai Selong Belanak yang berpasir halus untuk bersantai di tepi pantai sambil menikmati suasana senja yang damai sebelum kembali ke penginapan untuk beristirahat.",
+            },
+            {
+                title: "Hari 3: GILI TRAWANGAN – GILI MENO",
+                image: "assets/images/day-3-lombok.jfif",
+                description: "Setelah sarapan pagi, Anda diajak menempuh perjalanan darat menuju pelabuhan di kawasan Lombok Utara untuk menyeberang menggunakan perahu wisata menuju gugusan pulau eksotis Gili. Anda akan menikmati kegiatan island hopping dan snorkeling di perairan sejernih kristal di sekitar Gili Meno yang tersohor dengan taman terumbu karang warna-warni serta instalasi patung bawah lautnya yang ikonik. Siang hingga sore hari, kapal merapat di Gili Trawangan, di mana Anda memiliki waktu bebas untuk berkeliling pulau menggunakan sepeda atau cidomo maupun sekadar bersantai di tepi pantai sebelum kembali menyeberang menuju penginapan di daratan utama.",
+            },
+            {
+                title: "Hari 4: SENGGIGI – OLEH-OLEH – KEPULANGAN",
+                image: "assets/images/day-4-lombok.jfif",
+                description: "Setelah sarapan dan proses check-out dari hotel, Anda diajak menyusuri jalur pesisir barat yang berkelok indah menuju kawasan Pantai Senggigi untuk menikmati pemandangan laut lepas dan perbukitan dari titik pandang tepi jalan. Sebelum menuju bandara, Anda diajak singgah di pusat oleh-oleh khas Lombok untuk berburu kain tenun songket tradisional, perhiasan mutiara air laut asli, serta camilan lokal seperti dodol rumput laut dan susu kuda liar, lalu diantar menuju bandara untuk penerbangan kembali ke kota asal.",
+            },
+        ],
+        includes: [
+            "Transportasi wisata ber-AC selama 4 hari serta penjemputan dan pengantaran bandara.",
+            "Akomodasi hotel selama 3 malam termasuk sarapan harian.",
+            "Sewa perahu wisata untuk kegiatan island hopping Gili Trawangan dan Gili Meno.",
+            "Pemandu lokal, air mineral selama tur, serta perlengkapan snorkeling dasar dan pelampung.",
+            "Tiket masuk seluruh objek wisata dan donasi desa adat sesuai program.",
+        ],
+    },
+    wakatobi: {
+        name: "Wakatobi",
+        location: "Sulawesi Tenggara",
+        image: "assets/images/wakatobi-island.jfif",
+        duration: "4 Hari 3 Malam",
+        price: 6800000,
+        itinerary: [
+            {
+                title: "Hari 1: KEDATANGAN – WANGI-WANGI",
+                image: "assets/images/day-1-wakatobi.jpg",
+                description: "Setibanya Anda di Bandara Matahora Pulau Wangi-Wangi, Anda akan disambut oleh tim lokal kami dan langsung diantar menuju penginapan untuk proses check-in serta beristirahat sejenak melepas lelah. Pada sore hari, Anda diajak melakukan orientasi pulau dengan menyusuri kawasan pesisir dan mengunjungi pantai-pantai indah di sekitar Wangi-Wangi untuk menikmati semilir angin laut Sulawesi. Hari pertama ditutup dengan menyaksikan panorama matahari terbenam yang memerah di cakrawala laut sebelum makan malam dan bermalam di Wangi-Wangi.",
+            },
+            {
+                title: "Hari 2: WANGI-WANGI – TOMIA",
+                image: "assets/images/day-2-wakatobi.jfif",
+                description: "Setelah sarapan pagi, Anda diajak menuju pelabuhan untuk menyeberang menggunakan kapal cepat melintasi perairan biru menuju Pulau Tomia yang tersohor di kalangan penyelam dunia sebagai salah satu surga bawah laut terbaik. Setibanya di Tomia, Anda diajak berjalan menyusuri perkampungan pesisir yang ramah dan dilanjutkan dengan aktivitas snorkeling di titik terumbu karang pilihan yang memiliki visibilitas air luar biasa jernih serta ribuan ikan karang. Menjelang sore, Anda dapat bersantai menikmati pemandangan perbukitan hijau Tomia sebelum beristirahat di penginapan setempat.",
+            },
+            {
+                title: "Hari 3: PULAU HOGA – DESA BAJO MOLA",
+                image: "assets/images/day-3-wakatobi.jfif",
+                description: "Setelah sarapan, petualangan bahari berlanjut menuju Pulau Hoga yang dikelilingi hamparan pasir putih halus dan taman laut yang sangat terjaga kealamiannya, tempat Anda dapat kembali berenang atau snorkeling didampingi pemandu lokal. Pada sore hari setelah kapal kembali merapat di kawasan Wangi-Wangi, Anda diajak berkunjung ke Desa Bajo Mola untuk menyaksikan secara langsung keunikan budaya dan kehidupan sehari-hari masyarakat Suku Bajo yang tinggal di rumah-rumah panggung di atas perairan laut sebelum kembali ke hotel untuk bermalam.",
+            },
+            {
+                title: "Hari 4: WANGI-WANGI – KEPULANGAN",
+                image: "assets/images/day-4-wakatobi.jpg",
+                description: "Setelah menikmati sarapan pagi di penginapan, Anda memiliki waktu bebas untuk berjalan santai di sekitar pantai, mengabadikan suasana pagi pulau, atau membeli cendera mata dan kerajinan khas Wakatobi. Setelah proses check-out selesai, Anda akan diantar kembali menuju Bandara Matahora untuk penerbangan pulang dengan membawa pulang kenangan indah dari jantung segitiga terumbu karang dunia.",
+            },
+        ],
+        includes: [
+            "Akomodasi penginapan selama 3 malam termasuk sarapan pagi.",
+            "Transportasi darat lokal serta penjemputan dan pengantaran Bandara Matahora Wangi-Wangi.",
+            "Transportasi laut antarpulau (Wangi-Wangi, Tomia, dan Hoga) sesuai jadwal program.",
+            "Pemandu wisata lokal, perlengkapan snorkeling dasar, dan jaket pelampung.",
+            "Air mineral selama kegiatan tur berlangsung.",
+        ],
+        includesNote: "Tiket masuk/izin konservasi Taman Nasional Wakatobi dan biaya aktivitas menyelam (diving) dibayarkan langsung sesuai ketentuan setempat.",
+    },
+    "danau-toba": {
+        name: "Danau Toba",
+        location: "Sumatera Utara",
+        image: "assets/images/mount-danau-toba.jpg",
+        duration: "3 Hari 2 Malam",
+        originalPrice: 4200000,
+        price: 3650000,
+        itinerary: [
+            {
+                title: "Hari 1: MEDAN – PARAPAT – PULAU SAMOSIR",
+                image: "assets/images/day-1-danau-toba.jpg",
+                description: "Perjalanan dimulai pada pagi hari dari Kota Medan menuju Kota Parapat melalui jalur darat yang menyuguhkan pemandangan hamparan perkebunan kelapa sawit dan karet serta udara sejuk dataran tinggi Pematangsiantar. Setibanya di Pelabuhan Parapat, Anda langsung menyeberang menggunakan kapal feri atau perahu wisata melintasi perairan Danau Toba menuju Pulau Samosir yang berada tepat di tengah danau vulkanik terbesar di dunia tersebut. Setelah proses check-in di penginapan tepi danau, Anda memiliki waktu bebas untuk bersantai menikmati udara pegunungan yang segar dan panorama senja di tepi Danau Toba.",
+            },
+            {
+                title: "Hari 2: TOMOK – AMBARITA – SIMANINDO",
+                image: "assets/images/day-2-danau-toba.jfif",
+                description: "Setelah sarapan dengan latar pemandangan danau yang tenang, Anda diajak menjelajahi kekayaan sejarah dan budaya Batak di Desa Tomok untuk melihat langsung kompleks Makam Kuno Raja Sidabutar serta berbelanja kain tenun ulos di deretan pasar wisata setempat. Perjalanan berlanjut menuju Desa Ambarita untuk menyaksikan deretan rumah adat Bolon beratap melengkung dan situs kursi batu persidangan bersejarah. Siang hingga sore hari, Anda diajak menyusuri kawasan Simanindo untuk menikmati keindahan tepian danau serta perbukitan hijau Samosir sebelum kembali ke penginapan untuk bermalam.",
+            },
+            {
+                title: "Hari 3: SAMOSIR – PARAPAT – MEDAN",
+                image: "assets/images/day-3-danatu-toba.jfif",
+                description: "Setelah sarapan pagi dan menikmati suasana tenang terakhir di tepi Danau Toba, Anda bersiap untuk proses check-out dan menyeberang kembali menggunakan kapal menuju Pelabuhan Parapat. Perjalanan darat dilanjutkan kembali menuju Kota Medan dengan singgah sejenak di toko oleh-oleh legendaris di Pematangsiantar seperti Toko Paten serta pusat kuliner khas Medan untuk membeli Bika Ambon dan Bolu Meranti, sebelum akhirnya diantar menuju Bandara Internasional Kualanamu atau titik pengantaran di Kota Medan.",
+            },
+        ],
+        includes: [
+            "Transportasi darat ber-AC rute Medan – Parapat pulang-pergi sesuai jadwal.",
+            "Akomodasi hotel/penginapan selama 2 malam di Pulau Samosir termasuk sarapan pagi.",
+            "Tiket kapal penyeberangan Parapat – Pulau Samosir pulang-pergi.",
+            "Transportasi lokal dan pemandu wisata selama eksplorasi budaya di Pulau Samosir.",
+            "Tiket masuk objek wisata budaya dan air mineral selama perjalanan.",
+        ],
+    },
+    bunaken: {
+        name: "Bunaken",
+        location: "Sulawesi Utara",
+        image: "assets/images/bunaken-island.jfif",
+                duration: "3 Hari 2 Malam",
+        price: 4600000,
+        itinerary: [
+            {
+                title: "Hari 1: MANADO – BUNAKEN – PANTAI LIANG",
+                image: "assets/images/day-1-bunaken.jpg",
+                description: "Setibanya Anda di Bandara Internasional Sam Ratulangi atau titik kumpul di Kota Manado, tim kami akan menjemput dan mengantar Anda menuju pelabuhan untuk menyeberang menggunakan perahu motor menuju Pulau Bunaken. Setelah tiba dan melakukan proses check-in di resor atau penginapan tepi pulau, Anda diajak bersantai di Pantai Liang yang terkenal dengan hamparan pasir putihnya yang bersih dan air laut jernih bergradasi biru toska. Menjelang sore hari, nikmati suasana pulau yang damai dengan latar pemandangan siluet Gunung Manado Tua di kejauhan sebelum makan malam dan bermalam di Bunaken.",
+            },
+            {
+                title: "Hari 2: TAMAN LAUT BUNAKEN – PULAU SILADEN",
+                image: "assets/images/day-2-bunaken.jfif",
+                description: "Setelah sarapan pagi di penginapan, Anda diajak menaiki perahu wisata untuk menjelajahi keindahan bawah laut Taman Nasional Bunaken yang mendunia dengan formasi dinding karang vertikal (underwater great walls) dan ribuan spesies ikan tropis berwarna-warni. Anda dapat menikmati aktivitas snorkeling di beberapa titik taman laut terbaik yang aman bersama pemandu lokal berpengalaman. Pada siang hari, perjalanan dilanjutkan singgah ke Pulau Siladen yang mungil dan tenang untuk makan siang serta bersantai di tepi pantai sebelum kembali ke penginapan pada sore hari.",
+            },
+            {
+                title: "Hari 3: BUNAKEN – MANADO – KEPULANGAN",
+                image: "assets/images/day-3-bunaken.jfif",
+                description: "Setelah sarapan dan menikmati udara segar pagi hari di tepi pantai Pulau Bunaken, Anda bersiap untuk proses check-out dan menyeberang kembali menuju pelabuhan di Kota Manado. Setibanya di daratan utama, Anda memiliki waktu luang untuk singgah di pusat oleh-oleh khas Sulawesi Utara seperti klappertaart lembut, manisan pala, dan sambal roa sebelum akhirnya diantar menuju Bandara Sam Ratulangi untuk penerbangan kembali ke kota asal.",
+            },
+        ],
+        includes: [
+            "Transportasi darat di Manado serta penjemputan dan pengantaran bandara sesuai jadwal.",
+            "Perahu penyeberangan rute Manado – Pulau Bunaken pulang-pergi.",
+            "Akomodasi penginapan selama 2 malam di Pulau Bunaken termasuk sarapan pagi.",
+            "Sewa perahu wisata untuk tur snorkeling Taman Laut Bunaken dan kunjungan Pulau Siladen.",
+            "Pemandu lokal, air mineral selama tur, serta perlengkapan snorkeling dasar dan pelampung.",
+        ],
+        includesNote: "Tiket masuk kawasan konservasi Taman Nasional Bunaken dan aktivitas menyelam (diving) dikenakan biaya tambahan sesuai ketentuan setempat.",
+    },
 };
 
 const destinationKey = new URLSearchParams(window.location.search).get("destinasi");
@@ -147,6 +322,20 @@ if (!destination) {
     document.querySelector(".detail-lokasi").textContent = destination.location;
     document.querySelector(".detail-judul").textContent = destination.name;
     document.querySelector(".detail-durasi").textContent = destination.duration;
+    const originalPrice = document.querySelector(".detail-harga-asli");
+    originalPrice.hidden = !destination.originalPrice;
+    if (destination.originalPrice) {
+        originalPrice.textContent = new Intl.NumberFormat("id-ID", {
+            style: "currency",
+            currency: "IDR",
+            maximumFractionDigits: 0,
+        }).format(destination.originalPrice);
+    }
+    document.querySelector(".detail-harga-sekarang").textContent = new Intl.NumberFormat("id-ID", {
+        style: "currency",
+        currency: "IDR",
+        maximumFractionDigits: 0,
+    }).format(destination.price);
     const choosePackageLink = document.querySelector(".detail-pilih-paket");
     choosePackageLink.href = `index.html?paket=${encodeURIComponent(destinationKey)}#destinasi`;
     choosePackageLink.hidden = false;
