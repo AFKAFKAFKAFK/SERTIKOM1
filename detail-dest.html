@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" class="halaman">
+<html lang="id" class="site-page">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,38 +9,37 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="assets/css/style.css">
   </head>
-  <body class="halaman">
-    <main class="detail-destinasi">
-      <a class="detail-kembali" href="index.html#destinasi">Kembali ke destinasi</a>
-      <p class="detail-error" hidden>Paket tidak ditemukan. Silakan pilih destinasi dari halaman utama.</p>
-      <article class="detail-kartu">
-        <img class="detail-gambar" alt="">
-        <div class="detail-konten">
-          <header class="detail-kepala">
-            <p class="detail-lokasi"></p>
-            <h1 class="detail-judul"></h1>
-            <p class="detail-durasi"></p>
-            <p class="detail-harga" aria-label="Harga paket">
-              <s class="detail-harga-asli" hidden></s>
-              <strong class="detail-harga-sekarang"></strong>
+  <body class="site-page">
+    <main class="destination-detail-page">
+      <a class="detail-back-link" href="index.html#destinasi">Kembali ke destinasi</a>
+      <p class="error-message" hidden>Paket tidak ditemukan. Silakan pilih destinasi dari halaman utama.</p>
+      <article class="destination-detail-card">
+        <img class="destination-detail-image" alt="">
+        <div class="destination-detail-content">
+          <header class="destination-detail-header">
+            <p class="destination-detail-location"></p>
+            <h1 class="destination-detail-title"></h1>
+            <p class="destination-detail-duration"></p>
+            <p class="destination-detail-price" aria-label="Harga paket">
+              <strong class="destination-detail-price-current"></strong>
               <span>/ orang</span>
             </p>
           </header>
-          <h2 class="detail-itinerary-title">Rangkaian Perjalanan</h2>
-          <ol class="detail-itinerary" aria-label="Rangkaian perjalanan" hidden></ol>
+          <h2 class="itinerary-heading">Rangkaian Perjalanan</h2>
+          <ol class="itinerary-list" aria-label="Rangkaian perjalanan" hidden></ol>
         </div>
       </article>
-      <section class="detail-fasilitas" aria-labelledby="detail-fasilitas-title" hidden>
-        <h2 class="detail-fasilitas-title" id="detail-fasilitas-title">
+      <section class="included-features" aria-labelledby="detail-fasilitas-title" hidden>
+        <h2 class="included-heading" id="detail-fasilitas-title">
           Fasilitas yang Termasuk
         </h2>
-        <ul class="detail-fasilitas-list"></ul>
-        <p class="detail-fasilitas-note" hidden></p>
+        <ul class="included-list"></ul>
+        <p class="included-note" hidden></p>
       </section>
-      <a class="dest-button detail-pilih-paket" href="index.html#destinasi" hidden>PILIH PAKET <i class="fa-solid fa-angle-right" aria-hidden="true"></i></a>
-      <section class="detail-lainnya" aria-label="Paket destinasi lainnya" hidden>
-        <h2 class="detail-subjudul">Paket Destinasi Lainnya</h2>
-        <div class="detail-lainnya-grid"></div>
+      <a class="destination-button detail-book-button" href="index.html#destinasi" hidden>PILIH PAKET <i class="fa-solid fa-angle-right" aria-hidden="true"></i></a>
+      <section class="related-destinations" aria-label="Paket destinasi lainnya" hidden>
+        <h2 class="related-heading">Paket Destinasi Lainnya</h2>
+        <div class="related-grid"></div>
       </section>
     </main>
     <script src="assets/js/detail-dest.js"></script>

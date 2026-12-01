@@ -4,8 +4,7 @@ const destinations = {
         location: "Bali",
         image: "assets/images/bali-monument.jpg",
         duration: "3 Hari 2 Malam",
-        originalPrice: 3500000,
-        price: 2450000,
+        price: 3500000,
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – PESONA BALI SELATAN – JIMBARAN",
@@ -67,8 +66,7 @@ const destinations = {
         location: "Jawa Timur",
         image: "assets/images/bromo-sunrise.jpg",
         duration: "4 Hari 3 Malam",
-        originalPrice: 5750000,
-        price: 4800000,
+        price: 5750000,
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – KOTA WISATA BATU",
@@ -170,8 +168,7 @@ const destinations = {
         location: "Nusa Tenggara Barat",
         image: "assets/images/mount-lombok.jpg",
         duration: "4 Hari 3 Malam",
-        originalPrice: 3500000,
-        price: 2800000,
+        price: 3500000,
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – PANTAI KUTA – MANDALIKA",
@@ -244,8 +241,7 @@ const destinations = {
         location: "Sumatera Utara",
         image: "assets/images/mount-danau-toba.jpg",
         duration: "3 Hari 2 Malam",
-        originalPrice: 4200000,
-        price: 3650000,
+        price: 4200000,
         itinerary: [
             {
                 title: "Hari 1: MEDAN – PARAPAT – PULAU SAMOSIR",
@@ -307,60 +303,56 @@ const destinations = {
 
 const destinationKey = new URLSearchParams(window.location.search).get("destinasi");
 const destination = destinations[destinationKey];
-const detailCard = document.querySelector(".detail-kartu");
-const otherDestinations = document.querySelector(".detail-lainnya");
+const detailCard = document.querySelector(".destination-detail-card");
+const otherDestinations = document.querySelector(".related-destinations");
 
 if (!destination) {
     detailCard.hidden = true;
     otherDestinations.hidden = true;
-    document.querySelector(".detail-error").hidden = false;
+    document.querySelector(".error-message").hidden = false;
 } else {
     document.title = `${destination.name} | Jelajah Nusa`;
-    const image = document.querySelector(".detail-gambar");
+    const image = document.querySelector(".destination-detail-image");
     image.src = destination.image;
     image.alt = destination.name;
-    document.querySelector(".detail-lokasi").textContent = destination.location;
-    document.querySelector(".detail-judul").textContent = destination.name;
-    document.querySelector(".detail-durasi").textContent = destination.duration;
-    const originalPrice = document.querySelector(".detail-harga-asli");
-    originalPrice.hidden = !destination.originalPrice;
-    if (destination.originalPrice) {
-        originalPrice.textContent = new Intl.NumberFormat("id-ID", {
-            style: "currency",
-            currency: "IDR",
-            maximumFractionDigits: 0,
-        }).format(destination.originalPrice);
-    }
-    document.querySelector(".detail-harga-sekarang").textContent = new Intl.NumberFormat("id-ID", {
+    document.querySelector(".destination-detail-location").textContent = destination.location;
+    document.querySelector(".destination-detail-title").textContent = destination.name;
+    document.querySelector(".destination-detail-duration").textContent = destination.duration;
+    document.querySelector(".destination-detail-price-current").textContent = new Intl.NumberFormat("id-ID", {
         style: "currency",
         currency: "IDR",
         maximumFractionDigits: 0,
     }).format(destination.price);
-    const choosePackageLink = document.querySelector(".detail-pilih-paket");
+    const choosePackageLink = document.querySelector(".detail-book-button");
     choosePackageLink.href = `index.html?paket=${encodeURIComponent(destinationKey)}#destinasi`;
     choosePackageLink.hidden = false;
-    const itineraryList = document.querySelector(".detail-itinerary");
+    const itineraryList = document.querySelector(".itinerary-list");
     itineraryList.hidden = false;
     destination.itinerary.forEach((day) => {
         const item = document.createElement("li");
-        item.className = "detail-itinerary-item";
+        item.className = "itinerary-item";
+
+        const media = document.createElement("div");
+        media.className = "destination-itinerary-media";
 
         const image = document.createElement("img");
-        image.className = "detail-itinerary-image";
+        image.className = "itinerary-image";
         image.src = day.image || destination.image;
         image.alt = day.image ? day.title : "";
         image.loading = "lazy";
         image.decoding = "async";
 
+        media.append(image);
+
         const copy = document.createElement("div");
-        copy.className = "detail-itinerary-copy";
+        copy.className = "itinerary-content";
 
         const heading = document.createElement("h2");
-        heading.className = "detail-itinerary-day";
+        heading.className = "itinerary-day-title";
         day.title.split(" – ").forEach((part, index) => {
             if (index > 0) {
                 const separator = document.createElement("i");
-                separator.className = "fa-solid fa-angle-right detail-itinerary-separator";
+                separator.className = "fa-solid fa-angle-right itinerary-separator";
                 separator.setAttribute("aria-hidden", "true");
                 heading.append(separator, document.createTextNode(" "));
             }
@@ -371,46 +363,46 @@ if (!destination) {
         });
 
         const text = document.createElement("p");
-        text.className = "detail-itinerary-description";
+        text.className = "itinerary-description";
         text.textContent = day.description;
 
         copy.append(heading, text);
-        item.append(image, copy);
+        item.append(media, copy);
         itineraryList.append(item);
     });
 
-    const includedSection = document.querySelector(".detail-fasilitas");
-    const includedList = document.querySelector(".detail-fasilitas-list");
+    const includedSection = document.querySelector(".included-features");
+    const includedList = document.querySelector(".included-list");
     destination.includes.forEach((facility) => {
         const item = document.createElement("li");
-        item.className = "detail-fasilitas-item";
+        item.className = "included-item";
         item.textContent = facility;
         includedList.append(item);
     });
 
     if (destination.includesNote) {
-        const note = document.querySelector(".detail-fasilitas-note");
+        const note = document.querySelector(".included-note");
         note.textContent = `Catatan: ${destination.includesNote}`;
         note.hidden = false;
     }
 
     includedSection.hidden = false;
 
-    const destinationGrid = document.querySelector(".detail-lainnya-grid");
+    const destinationGrid = document.querySelector(".related-grid");
     for (const [key, other] of Object.entries(destinations)) {
         if (key === destinationKey) continue;
 
         const link = document.createElement("a");
-        link.className = "detail-lainnya-link";
+        link.className = "related-link";
         link.href = `?destinasi=${key}`;
 
         const otherImage = document.createElement("img");
-        otherImage.className = "detail-lainnya-gambar";
+        otherImage.className = "related-image";
         otherImage.src = other.image;
         otherImage.alt = "";
 
         const name = document.createElement("span");
-        name.className = "detail-lainnya-nama";
+        name.className = "related-name";
         name.textContent = other.name;
 
         link.append(otherImage, name);

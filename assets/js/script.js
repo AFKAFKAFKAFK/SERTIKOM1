@@ -1,10 +1,22 @@
-const navbar = document.querySelector(".container-nav");
+const navbar = document.querySelector(".navbar-container");
+// Begitu halaman bergeser sedikit, background pill navbar langsung muncul
+const STICKY_THRESHOLD = 8;
+let navbarFrameRequested = false;
 
 function updateNavbarPosition() {
-    navbar.classList.toggle("is-sticky", window.scrollY > 0);
+    navbarFrameRequested = false;
+    if (!navbar) return;
+    navbar.classList.toggle("is-scrolled", window.scrollY > STICKY_THRESHOLD);
 }
 
-window.addEventListener("scroll", updateNavbarPosition, { passive: true });
+function requestNavbarUpdate() {
+    if (navbarFrameRequested) return;
+    navbarFrameRequested = true;
+    window.requestAnimationFrame(updateNavbarPosition);
+}
+
+window.addEventListener("scroll", requestNavbarUpdate, { passive: true });
+window.addEventListener("resize", requestNavbarUpdate);
 updateNavbarPosition();
 
 if (window.AOS) {
@@ -20,7 +32,7 @@ document.addEventListener("visibilitychange", () => {
 });
 
 if (window.Swiper) {
-    new Swiper(".destSwiper", {
+    new Swiper(".destination-slider", {
     loop: true,
     spaceBetween: 24,
     slidesPerGroup: 1,
@@ -31,7 +43,7 @@ if (window.Swiper) {
         pauseOnMouseEnter: true,
     },
     pagination: {
-        el: ".dest-pagination",
+        el: ".destination-pagination",
         clickable: true,
     },
     breakpoints: {
@@ -56,15 +68,15 @@ if (window.Swiper) {
 }
 
 const packages = {
-    bali: { name: "Bali", duration: "3 Hari 2 Malam", originalPrice: 3500000, price: 2450000, image: "assets/images/bali-monument.jpg", route: "Uluwatu → Jimbaran → Kintamani → Ubud → Oleh-oleh Bali" },
-    "raja-ampat": { name: "Raja Ampat", duration: "2 Hari 1 Malam", price: 1350000, image: "assets/images/raja-ampat-beach.jpg", route: "Sorong → Waisai → Piaynemo → Yenbuba → Pasir Timbul" },
-    bromo: { name: "Bromo", duration: "4 Hari 3 Malam", originalPrice: 5750000, price: 4800000, image: "assets/images/bromo-sunrise.jpg", route: "Kota Batu → Sunrise Bromo → Tumpak Sewu → Kuliner Malang" },
-    "labuan-bajo": { name: "Labuan Bajo", duration: "3 Hari 2 Malam", price: 3950000, image: "assets/images/labuan-bajo-beach.jpg", route: "Kelor → Padar → Pink Beach → Pulau Komodo → Kanawa" },
-    yogyakarta: { name: "Yogyakarta", duration: "3 Hari 2 Malam", price: 3200000, image: "assets/images/yogyakarta-prambanan-temple.jpg", route: "Borobudur → Prambanan → Keraton → Malioboro" },
-    lombok: { name: "Lombok", duration: "4 Hari 3 Malam", originalPrice: 3500000, price: 2800000, image: "assets/images/mount-lombok.jpg", route: "Mandalika → Desa Sade → Gili Trawangan → Senggigi" },
-    wakatobi: { name: "Wakatobi", duration: "4 Hari 3 Malam", price: 6800000, image: "assets/images/wakatobi-island.jfif", route: "Wangi-Wangi → Tomia → Hoga → Desa Bajo Mola" },
-    "danau-toba": { name: "Danau Toba", duration: "3 Hari 2 Malam", originalPrice: 4200000, price: 3650000, image: "assets/images/mount-danau-toba.jpg", route: "Parapat → Tomok → Ambarita → Simanindo" },
-    bunaken: { name: "Bunaken", duration: "3 Hari 2 Malam", price: 4600000, image: "assets/images/bunaken-island.jfif", route: "Manado → Bunaken → Siladen → Pantai Liang" },
+    bali: { name: "Bali", duration: "3 Hari 2 Malam", price: 3500000, image: "assets/images/bali-monument.jpg", description: "Jelajahi pantai, budaya Ubud, dan panorama indah Pulau Dewata.", route: "Uluwatu → Jimbaran → Kintamani → Ubud → Oleh-oleh Bali" },
+    "raja-ampat": { name: "Raja Ampat", duration: "2 Hari 1 Malam", price: 1350000, image: "assets/images/raja-ampat-beach.jpg", description: "Nikmati gugusan pulau karst dan pesona bawah laut Papua Barat.", route: "Sorong → Waisai → Piaynemo → Yenbuba → Pasir Timbul" },
+    bromo: { name: "Bromo", duration: "4 Hari 3 Malam", price: 5750000, image: "assets/images/bromo-sunrise.jpg", description: "Saksikan matahari terbit dan jelajahi alam pegunungan Jawa Timur.", route: "Kota Batu → Sunrise Bromo → Tumpak Sewu → Kuliner Malang" },
+    "labuan-bajo": { name: "Labuan Bajo", duration: "3 Hari 2 Malam", price: 3950000, image: "assets/images/labuan-bajo-beach.jpg", description: "Berlayar ke Pulau Padar, Pink Beach, dan habitat Komodo.", route: "Kelor → Padar → Pink Beach → Pulau Komodo → Kanawa" },
+    yogyakarta: { name: "Yogyakarta", duration: "3 Hari 2 Malam", price: 3200000, image: "assets/images/yogyakarta-prambanan-temple.jpg", description: "Temukan candi bersejarah, suasana keraton, dan Malioboro.", route: "Borobudur → Prambanan → Keraton → Malioboro" },
+    lombok: { name: "Lombok", duration: "4 Hari 3 Malam", price: 3500000, image: "assets/images/mount-lombok.jpg", description: "Jelajahi pantai Mandalika, budaya Sasak, dan Gili yang memikat.", route: "Mandalika → Desa Sade → Gili Trawangan → Senggigi" },
+    wakatobi: { name: "Wakatobi", duration: "4 Hari 3 Malam", price: 6800000, image: "assets/images/wakatobi-island.jfif", description: "Rasakan snorkeling dan keindahan terumbu karang kelas dunia.", route: "Wangi-Wangi → Tomia → Hoga → Desa Bajo Mola" },
+    "danau-toba": { name: "Danau Toba", duration: "3 Hari 2 Malam", price: 4200000, image: "assets/images/mount-danau-toba.jpg", description: "Nikmati panorama danau vulkanik dan budaya Pulau Samosir.", route: "Parapat → Tomok → Ambarita → Simanindo" },
+    bunaken: { name: "Bunaken", duration: "3 Hari 2 Malam", price: 4600000, image: "assets/images/bunaken-island.jfif", description: "Jelajahi surga bawah laut dengan terumbu karang yang kaya.", route: "Manado → Bunaken → Siladen → Pantai Liang" },
 };
 
 const bookingModalElement = document.querySelector("#paket");
@@ -236,9 +248,32 @@ function showPackageDetails(packageKey) {
     }
 
     document.querySelector("#paketLabel").textContent = `Paket ${selectedPackage.name}`;
-    document.querySelector("#selected-package").textContent =
-        `${selectedPackage.name} - ${selectedPackage.duration} - ${currency.format(selectedPackage.price)} / orang`;
-    bookingModalElement.classList.add("detail-pemesanan-terbuka");
+    const packageSummary = document.querySelector("#selected-package");
+    packageSummary.replaceChildren();
+
+    const summaryImage = document.createElement("img");
+    summaryImage.className = "booking-summary-image";
+    summaryImage.src = selectedPackage.image;
+    summaryImage.alt = `Pemandangan destinasi ${selectedPackage.name}`;
+
+    const summaryContent = document.createElement("div");
+    summaryContent.className = "booking-summary-content";
+
+    const summaryName = document.createElement("h2");
+    summaryName.className = "booking-summary-name";
+    summaryName.textContent = selectedPackage.name;
+
+    const summaryDescription = document.createElement("p");
+    summaryDescription.className = "booking-summary-description";
+    summaryDescription.textContent = selectedPackage.description;
+
+    const summaryMeta = document.createElement("p");
+    summaryMeta.className = "booking-summary-meta";
+    summaryMeta.textContent = `${selectedPackage.duration} · ${currency.format(selectedPackage.price)} / orang`;
+
+    summaryContent.append(summaryName, summaryDescription, summaryMeta);
+    packageSummary.append(summaryImage, summaryContent);
+    bookingModalElement.classList.add("booking-modal--details-open");
     chooser.hidden = true;
     bookingDetails.hidden = false;
     setMinimumTravelDate();
@@ -248,7 +283,7 @@ function showPackageDetails(packageKey) {
 function showPackageChooser() {
     selectedPackage = null;
     document.querySelector("#paketLabel").textContent = "Pilih paket Anda";
-    bookingModalElement.classList.remove("detail-pemesanan-terbuka");
+    bookingModalElement.classList.remove("booking-modal--details-open");
     chooser.hidden = false;
     bookingDetails.hidden = true;
 }
@@ -258,36 +293,36 @@ Object.entries(packages).forEach(([key, packageInfo]) => {
     slide.className = "swiper-slide";
 
     const card = document.createElement("article");
-    card.className = "kartu-paket-modal";
+    card.className = "package-card";
 
     const image = document.createElement("img");
-    image.className = "gambar-paket-modal";
+    image.className = "package-image";
     image.src = packageInfo.image;
     image.alt = packageInfo.name;
     image.loading = "lazy";
     image.decoding = "async";
 
     const content = document.createElement("div");
-    content.className = "isi-paket-modal";
+    content.className = "package-content";
 
     const name = document.createElement("h3");
-    name.className = "nama-paket-modal";
+    name.className = "package-name";
     name.textContent = packageInfo.name;
 
     const duration = document.createElement("p");
-    duration.className = "durasi-paket-modal";
+    duration.className = "package-duration";
     duration.textContent = packageInfo.duration;
 
     const route = document.createElement("p");
-    route.className = "rute-paket-modal";
+    route.className = "package-route";
     const routeStops = packageInfo.route.split(" → ");
     route.setAttribute("role", "img");
     route.setAttribute("aria-label", `Rute: ${routeStops.join(", ")}`);
 
     const routeTrack = document.createElement("span");
-    routeTrack.className = "rute-paket-track";
+    routeTrack.className = "package-route-track";
     const routeLine = document.createElement("span");
-    routeLine.className = "rute-paket-line";
+    routeLine.className = "package-route-line";
     routeLine.setAttribute("aria-hidden", "true");
     routeStops.forEach((stop, index) => {
         if (index > 0) {
@@ -304,23 +339,15 @@ Object.entries(packages).forEach(([key, packageInfo]) => {
     route.append(routeTrack);
 
     const price = document.createElement("p");
-    price.className = "harga-paket-modal";
-    const originalPrice = document.createElement("s");
-    originalPrice.className = "harga-asli-paket-modal";
+    price.className = "package-price";
     const currentPrice = document.createElement("span");
-    currentPrice.className = "harga-utama-paket-modal";
-    if (packageInfo.originalPrice) {
-        originalPrice.textContent = currency.format(packageInfo.originalPrice);
-    } else {
-        originalPrice.textContent = "\u00a0";
-        originalPrice.setAttribute("aria-hidden", "true");
-    }
+    currentPrice.className = "package-price-current";
     currentPrice.textContent = `${currency.format(packageInfo.price)} / orang`;
-    price.append(originalPrice, currentPrice);
+    price.append(currentPrice);
 
     const selectButton = document.createElement("button");
     selectButton.type = "button";
-    selectButton.className = "btn btn-primary pilih-paket-modal";
+    selectButton.className = "btn btn-primary package-select-button";
     selectButton.dataset.packageOption = key;
     selectButton.textContent = "Pilih paket";
 
@@ -332,10 +359,11 @@ Object.entries(packages).forEach(([key, packageInfo]) => {
 
 function initializePackageSwiper() {
     if (!packageSwiper) {
-        packageSwiper = new Swiper(".paket-swiper", {
+        packageSwiper = new Swiper(".package-slider", {
             slidesPerView: 1,
             slidesPerGroup: 1,
             spaceBetween: 16,
+            grabCursor: true,
             breakpoints: {
                 768: {
                     slidesPerView: 2,
@@ -347,7 +375,7 @@ function initializePackageSwiper() {
                 },
             },
             pagination: {
-                el: ".paket-pagination",
+                el: ".package-pagination",
                 clickable: true,
             },
         });
@@ -421,7 +449,7 @@ window.addEventListener("scroll", updateActiveNavbarLink, { passive: true });
 window.addEventListener("resize", updateActiveNavbarLink);
 updateActiveNavbarLink();
 
-document.querySelectorAll(".button-hero-2").forEach((button) => {
+document.querySelectorAll(".button-primary").forEach((button) => {
     button.addEventListener("click", (event) => {
         event.preventDefault();
         showPackageChooser();
@@ -429,7 +457,7 @@ document.querySelectorAll(".button-hero-2").forEach((button) => {
     });
 });
 
-document.querySelectorAll(".dest-button[data-package]").forEach((button) => {
+document.querySelectorAll(".destination-button[data-package]").forEach((button) => {
     button.addEventListener("click", (event) => {
         event.preventDefault();
         showPackageDetails(button.dataset.package);
@@ -480,7 +508,7 @@ bookingModalElement.addEventListener("hidden.bs.modal", () => {
     chooser.hidden = false;
     bookingDetails.hidden = true;
     selectedPackage = null;
-    bookingModalElement.classList.remove("detail-pemesanan-terbuka");
+    bookingModalElement.classList.remove("booking-modal--details-open");
     document.querySelector("#paketLabel").textContent = "Pilih paket Anda";
 });
 
