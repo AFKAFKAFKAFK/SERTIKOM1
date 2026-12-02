@@ -8,17 +8,17 @@ const destinations = {
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – PESONA BALI SELATAN – JIMBARAN",
-                image: "assets/images/day-1-bali.jfif",
+                image: "assets/images/day-1-bali.jpg",
                 description: `Setibanya di Bandara Internasional I Gusti Ngurah Rai, Anda akan disambut dengan kalungan bunga dan langsung diantar menjelajahi pesona Bali bagian selatan. Destinasi pertama adalah Pantai Melasti atau Pantai Pandawa yang terkenal dengan tebing kapur menjulang dan air lautnya yang jernih. Menjelang sore, perjalanan berlanjut menuju Pura Luhur Uluwatu yang berdiri kokoh di atas tebing curam menghadap Samudra Hindia, tempat Anda dapat menyaksikan pertunjukan Tari Kecak dan Api dengan latar matahari terbenam yang memukau. Malam harinya, Anda diajak menikmati makan malam hidangan laut (seafood) di tepi Pantai Jimbaran sebelum diantar menuju hotel di kawasan Kuta atau Seminyak untuk check-in dan bermalam.`,
             },
             {
                 title: "Hari 2: KINTAMANI – TEGALALANG – PUSAT SENI UBUD",
-                image: "assets/images/day-2-bali.jfif",
+                image: "assets/images/day-2-bali.jpg",
                 description: `Setelah sarapan di hotel, Anda diajak bergerak menuju dataran tinggi Kintamani untuk menikmati udara sejuk sambil makan siang dengan panorama langsung menghadap Gunung Batur dan Danau Batur yang tenang. Perjalanan turun melewati kawasan Tegalalang untuk melihat keindahan terasering sawah hijau yang ikonik. Memasuki kawasan Ubud, Anda diajak berjalan-jalan santai melewati Puri Saren Agung (Istana Ubud) dan menikmati waktu bebas di Pasar Seni Ubud untuk berburu kerajinan tangan, lukisan, maupun kain khas Bali. Menjelang malam, Anda diantar kembali ke hotel untuk beristirahat.`,
             },
             {
                 title: "Hari 3: BELANJA OLEH-OLEH – KEPULANGAN",
-                image: "assets/images/day-3-bali.jfif",
+                image: "assets/images/day-3-bali.jpg",
                 description: `Setelah sarapan dan proses check-out dari hotel, Anda diajak singgah ke pusat oleh-oleh terbesar di Bali seperti Krisna atau The Keranjang untuk membeli camilan khas seperti Pie Susu, Kacang Disco, hingga kopi Bali. Jika waktu masih mencukupi, Anda dapat berjalan-jalan sejenak di sekitar kawasan pantai Kuta sebelum akhirnya diantar menuju Bandara Ngurah Rai untuk penerbangan kembali ke kota asal.`,
             },
         ],
@@ -41,12 +41,12 @@ const destinations = {
         itinerary: [
             {
                 title: "Hari 1: SORONG – WAISAI – PIAYNEMO – YENBUBA",
-                image: "assets/images/day-1-raja-ampat.jfif",
+                image: "assets/images/day-1-raja-ampat.jpg",
                 description: `Perjalanan dimulai pada pagi hari dengan penjemputan di Bandara Domine Eduard Osok Sorong menuju Pelabuhan Rakyat untuk menyeberang menggunakan kapal cepat menuju Waisai, ibu kota Kabupaten Raja Ampat. Setibanya di Waisai, Anda langsung diajak island hopping menuju Piaynemo, ikon utama Raja Ampat, di mana Anda akan mendaki anak tangga kayu untuk menyaksikan gugusan pulau karst di atas lautan biru toska. Tak jauh dari sana, Anda singgah di Telaga Bintang yang membentuk bintang alami bila dilihat dari puncak bukit. Setelah makan siang di Desa Wisata Sauwandarek sambil berinteraksi dengan warga lokal, Anda diajak snorkeling di Dermaga Yenbuba yang terkenal dengan taman karang dan ribuan ikan warna-warni. Menjelang malam, Anda diantar menuju resor atau homestay tepi pantai untuk makan malam dan bermalam.`,
             },
             {
                 title: "Hari 2: PASIR TIMBUL – WAISAI – SORONG",
-                image: "assets/images/day-2-raja-ampat.jfif",
+                image: "assets/images/day-2-raja-ampat.jpg",
                 description: `Setelah sarapan dengan pemandangan laut yang tenang, Anda diajak mengunjungi Pasir Timbul Mansuar, hamparan pasir putih halus yang hanya muncul di tengah lautan saat air sedang surut, menjadi lokasi sempurna untuk berfoto dan berenang santai. Perjalanan dilanjutkan kembali menuju Waisai untuk makan siang, berbelanja suvenir khas Papua, dan bersiap-siap. Pada sore hari, Anda akan menaiki kapal cepat kembali menuju Pelabuhan Sorong dan langsung diantar menuju Bandara Sorong atau hotel setempat untuk mengakhiri rangkaian perjalanan.`,
             },
         ],
@@ -70,22 +70,22 @@ const destinations = {
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – KOTA WISATA BATU",
-                image: "assets/images/day-1-bromo.jfif",
+                image: "assets/images/day-1-bromo.jpg",
                 description: `Setibanya Anda di titik penjemputan (Bandara Abdulrachman Saleh atau Stasiun Malang/Surabaya), Anda akan langsung disambut oleh tim kami dan diantar menuju kawasan dataran tinggi Kota Batu yang sejuk. Perjalanan dimulai dengan mengunjungi Coban Rondo, air terjun legendaris yang dikelilingi hutan pinus asri, serta berfoto di Taman Langit Gunung Banyak yang menawarkan panorama Kota Batu dari ketinggian. Menjelang sore, Anda diajak singgah di Alun-Alun Kota Batu untuk mencicipi jajanan hangat khas setempat sebelum diantar menuju hotel di kawasan Batu atau Malang untuk check-in dan bermalam.`,
             },
             {
                 title: "Hari 2: PETUALANGAN BROMO – SUNRISE PENANJAKAN",
-                image: "assets/images/day-2-bromo.jfif",
+                image: "assets/images/day-2-bromo.jpg",
                 description: `Dini hari sekitar pukul 00.30, Anda akan dijemput menggunakan kendaraan Jeep 4WD menuju kawasan Taman Nasional Bromo Tengger Semeru. Destinasi pertama adalah Penanjakan 1 atau Bukit Kingkong untuk menantikan momen matahari terbit (sunrise) dengan latar jajaran Gunung Bromo, Batok, dan Semeru yang megah. Setelah puas mengabadikan momen, perjalanan turun menuju Lautan Pasir untuk mendaki anak tangga menuju bibir Kawah Bromo. Petualangan dilanjutkan melintasi Pasir Berbisik yang eksotis dan singgah di Bukit Teletubbies (Padang Sabana) yang hijau membentang. Menjelang siang, Anda diantar kembali menuju penginapan untuk bersih-bersih dan beristirahat.`,
             },
             {
                 title: "Hari 3: EKSPEDISI AIR TERJUN TUMPAK SEWU – WISATA KULINER MALANG",
-                image: "assets/images/day-3-bromo.jfif",
+                image: "assets/images/day-3-bromo.jpg",
                 description: `Setelah sarapan di hotel, Anda diajak bergerak menuju wilayah selatan untuk menyaksikan kemegahan Air Terjun Tumpak Sewu yang dijuluki sebagai \"Niagara-nya Indonesia\" karena tirai airnya yang melebar di tebing melingkar. Anda dapat menikmati keindahan dari titik pandang atas maupun turun ke dasar lembah untuk merasakan kesegaran percikan airnya secara langsung. Pada sore hari, perjalanan kembali ke pusat Kota Malang untuk menikmati kuliner ikonik seperti Bakso President atau Rawon Rampal, dilanjutkan waktu bebas berbelanja oleh-oleh keripik buah dan Pia Cap Mangkok sebelum kembali ke hotel untuk bermalam.`,
             },
             {
                 title: "Hari 4: SANTAI PAGI – KEPULANGAN",
-                image: "assets/images/day-4-bromo.jfif",
+                image: "assets/images/day-4-bromo.jpg",
                 description: `Setelah sarapan pagi di hotel, Anda memiliki waktu bebas untuk menikmati udara segar pagi hari atau sekadar bersantai di area penginapan. Setelah proses check-out, Anda akan diantar kembali menuju Bandara atau Stasiun Malang/Surabaya sesuai dengan jadwal keberangkatan Anda. Perjalanan bersama kami pun berakhir dengan membawa pulang kenangan indah dari Jawa Timur.`,
             },
         ],
@@ -108,17 +108,17 @@ const destinations = {
         itinerary: [
             {
                 title: "Hari 1: PULAU KELOR – MANJARITE – PULAU KALONG",
-                image: "assets/images/day-1-labuan-bajo.jfif",
+                image: "assets/images/day-1-labuan-bajo.jpg",
                 description: `Setibanya di Bandara Komodo Labuan Bajo pada pagi hari, Anda langsung diantar menuju pelabuhan untuk memulai pengalaman berlayar (sailing trip) menggunakan kapal pinisi. Pelayaran pertama menuju Pulau Kelor, di mana Anda diajak trekking ringan menuju puncak bukit untuk melihat hamparan laut biru yang dikelilingi pulau-pulau kecil. Perjalanan berlanjut ke Pulau Manjarite untuk snorkeling perdana di perairan dangkal yang tenang dengan terumbu karang terjaga. Menjelang senja, kapal akan bersandar di dekat Pulau Kalong agar Anda dapat menyaksikan ribuan kelelawar terbang keluar dari hutan bakau dengan latar langit jingga matahari terbenam, dilanjutkan makan malam dan bermalam di atas kapal.`,
             },
             {
                 title: "Hari 2: PULAU PADAR – PINK BEACH – PULAU KOMODO – MANTA POINT",
-                image: "assets/images/day-2-labuan-bajo.jfif",
+                image: "assets/images/day-2-labuan-bajo.jpg",
                 description: `Pagi-pagi sekali, Anda diajak merapat ke Pulau Padar untuk mendaki menuju puncak tertinggi demi menyaksikan panorama tiga teluk ikonik dengan warna pasir yang berbeda. Setelah turun dari bukit, pelayaran berlanjut ke Pink Beach untuk bersantai di atas pasir merah muda yang langka dan berenang di airnya yang jernih. Siang harinya, Anda tiba di Pulau Komodo untuk melakukan trekking didampingi pemandu lokal (ranger) guna melihat langsung kehidupan komodo di habitat aslinya. Sore hari ditutup dengan berhenti di Taka Makassar, pulau pasir timbul berbentuk bulan sabit, serta snorkeling di Manta Point untuk berkesempatan berenang bersama ikan pari manta sebelum kapal kembali bersandar untuk makan malam dan bermalam.`,
             },
             {
                 title: "Hari 3: PULAU KANAWA – LABUAN BAJO – KEPULANGAN",
-                image: "assets/images/day-3-labuan-bajo.jfif",
+                image: "assets/images/day-3-labuan-bajo.jpg",
                 description: `Setelah sarapan di atas kapal dengan suasana laut pagi yang damai, Anda diajak menuju Pulau Kanawa sebagai destinasi terakhir untuk snorkeling santai di dermaga yang dikelilingi bintang laut dan ikan-ikan kecil. Menjelang siang, kapal berlayar kembali menuju Pelabuhan Labuan Bajo. Setibanya di daratan, Anda memiliki waktu untuk singgah di pusat oleh-oleh khas Nusa Tenggara Timur seperti kain tenun songke dan kopi manggarai sebelum diantar menuju Bandara Komodo untuk penerbangan pulang.`,
             },
         ],
@@ -151,7 +151,7 @@ const destinations = {
             },
             {
                 title: "Hari 3: KERATON – TAMANSARI – KEPULANGAN",
-                image: "assets/images/day-3-yogyakarta.jfif",
+                image: "assets/images/day-3-yogyakarta.jpg",
                 description: "Setelah sarapan dan proses check-out dari hotel, Anda diajak menyelami akar budaya Jawa dengan mengunjungi Keraton Ngayogyakarta Hadiningrat yang masih berfungsi sebagai pusat kebudayaan dan tempat tinggal resmi keluarga Kesultanan Yogyakarta. Tak jauh dari area keraton, perjalanan berlanjut menuju Istana Air Tamansari yang memukau dengan arsitektur kolam pemandian kerajaan kuno, lorong bawah tanah, serta sudut-sudut bangunan bersejarah yang fotogenik. Sebelum rangkaian liburan berakhir, Anda diberi kesempatan singgah di pusat oleh-oleh khas untuk berburu bakpia pathok hangat dan kain batik pilihan, lalu diantar menuju stasiun atau bandara sesuai jadwal keberangkatan pulang Anda.",
             },
         ],
@@ -172,22 +172,22 @@ const destinations = {
         itinerary: [
             {
                 title: "Hari 1: KEDATANGAN – PANTAI KUTA – MANDALIKA",
-                image: "assets/images/day-1-lombok.jfif",
+                image: "assets/images/day-1-lombok.jpg",
                 description: "Setibanya Anda di Bandara Internasional Zainuddin Abdul Madjid Lombok, Anda akan disambut oleh pemandu kami dan langsung diantar menyusuri pesisir selatan pulau menuju kawasan Pantai Kuta Mandalika. Pantai ini terkenal dengan garis pantainya yang luas, air laut biru jernih, serta butiran pasir putihnya yang bulat menyerupai biji merica. Menjelang sore hari, Anda diajak mendaki ringan menyusuri jalur hijau Bukit Merese untuk menyaksikan panorama teluk-teluk indah yang membentang di sepanjang pesisir selatan dengan latar matahari terbenam yang dramatis. Setelah puas mengabadikan momen senja, Anda diantar menuju hotel di kawasan Kuta Lombok untuk proses check-in dan bermalam.",
             },
             {
                 title: "Hari 2: DESA SADE – TANJUNG AAN – PANTAI SELONG BELANAK",
-                image: "assets/images/day-2-lombok.jfif",
+                image: "assets/images/day-2-lombok.jpg",
                 description: "Setelah sarapan di hotel, Anda diajak mengenal lebih dekat kekayaan budaya lokal dengan mengunjungi Desa Adat Sade, perkampungan tradisional Suku Sasak yang masih mempertahankan rumah beratap alang-alang dan lantai tanah liat hingga kini. Perjalanan kemudian berlanjut menuju Pantai Tanjung Aan yang memanjakan mata dengan hamparan pasir lembut dan perairan biru kehijauan yang tenang di antara dua bukit. Pada sore hari, Anda diajak bergeser ke Pantai Selong Belanak yang berpasir halus untuk bersantai di tepi pantai sambil menikmati suasana senja yang damai sebelum kembali ke penginapan untuk beristirahat.",
             },
             {
                 title: "Hari 3: GILI TRAWANGAN – GILI MENO",
-                image: "assets/images/day-3-lombok.jfif",
+                image: "assets/images/day-3-lombok.jpg",
                 description: "Setelah sarapan pagi, Anda diajak menempuh perjalanan darat menuju pelabuhan di kawasan Lombok Utara untuk menyeberang menggunakan perahu wisata menuju gugusan pulau eksotis Gili. Anda akan menikmati kegiatan island hopping dan snorkeling di perairan sejernih kristal di sekitar Gili Meno yang tersohor dengan taman terumbu karang warna-warni serta instalasi patung bawah lautnya yang ikonik. Siang hingga sore hari, kapal merapat di Gili Trawangan, di mana Anda memiliki waktu bebas untuk berkeliling pulau menggunakan sepeda atau cidomo maupun sekadar bersantai di tepi pantai sebelum kembali menyeberang menuju penginapan di daratan utama.",
             },
             {
                 title: "Hari 4: SENGGIGI – OLEH-OLEH – KEPULANGAN",
-                image: "assets/images/day-4-lombok.jfif",
+                image: "assets/images/day-4-lombok.jpg",
                 description: "Setelah sarapan dan proses check-out dari hotel, Anda diajak menyusuri jalur pesisir barat yang berkelok indah menuju kawasan Pantai Senggigi untuk menikmati pemandangan laut lepas dan perbukitan dari titik pandang tepi jalan. Sebelum menuju bandara, Anda diajak singgah di pusat oleh-oleh khas Lombok untuk berburu kain tenun songket tradisional, perhiasan mutiara air laut asli, serta camilan lokal seperti dodol rumput laut dan susu kuda liar, lalu diantar menuju bandara untuk penerbangan kembali ke kota asal.",
             },
         ],
@@ -202,7 +202,7 @@ const destinations = {
     wakatobi: {
         name: "Wakatobi",
         location: "Sulawesi Tenggara",
-        image: "assets/images/wakatobi-island.jfif",
+        image: "assets/images/day-1-wakatobi.jpg",
         duration: "4 Hari 3 Malam",
         price: 6800000,
         itinerary: [
@@ -213,12 +213,12 @@ const destinations = {
             },
             {
                 title: "Hari 2: WANGI-WANGI – TOMIA",
-                image: "assets/images/day-2-wakatobi.jfif",
+                image: "assets/images/day-2-wakatobi.jpg",
                 description: "Setelah sarapan pagi, Anda diajak menuju pelabuhan untuk menyeberang menggunakan kapal cepat melintasi perairan biru menuju Pulau Tomia yang tersohor di kalangan penyelam dunia sebagai salah satu surga bawah laut terbaik. Setibanya di Tomia, Anda diajak berjalan menyusuri perkampungan pesisir yang ramah dan dilanjutkan dengan aktivitas snorkeling di titik terumbu karang pilihan yang memiliki visibilitas air luar biasa jernih serta ribuan ikan karang. Menjelang sore, Anda dapat bersantai menikmati pemandangan perbukitan hijau Tomia sebelum beristirahat di penginapan setempat.",
             },
             {
                 title: "Hari 3: PULAU HOGA – DESA BAJO MOLA",
-                image: "assets/images/day-3-wakatobi.jfif",
+                image: "assets/images/day-3-wakatobi.jpg",
                 description: "Setelah sarapan, petualangan bahari berlanjut menuju Pulau Hoga yang dikelilingi hamparan pasir putih halus dan taman laut yang sangat terjaga kealamiannya, tempat Anda dapat kembali berenang atau snorkeling didampingi pemandu lokal. Pada sore hari setelah kapal kembali merapat di kawasan Wangi-Wangi, Anda diajak berkunjung ke Desa Bajo Mola untuk menyaksikan secara langsung keunikan budaya dan kehidupan sehari-hari masyarakat Suku Bajo yang tinggal di rumah-rumah panggung di atas perairan laut sebelum kembali ke hotel untuk bermalam.",
             },
             {
@@ -250,12 +250,12 @@ const destinations = {
             },
             {
                 title: "Hari 2: TOMOK – AMBARITA – SIMANINDO",
-                image: "assets/images/day-2-danau-toba.jfif",
+                image: "assets/images/day-2-danau-toba.jpg",
                 description: "Setelah sarapan dengan latar pemandangan danau yang tenang, Anda diajak menjelajahi kekayaan sejarah dan budaya Batak di Desa Tomok untuk melihat langsung kompleks Makam Kuno Raja Sidabutar serta berbelanja kain tenun ulos di deretan pasar wisata setempat. Perjalanan berlanjut menuju Desa Ambarita untuk menyaksikan deretan rumah adat Bolon beratap melengkung dan situs kursi batu persidangan bersejarah. Siang hingga sore hari, Anda diajak menyusuri kawasan Simanindo untuk menikmati keindahan tepian danau serta perbukitan hijau Samosir sebelum kembali ke penginapan untuk bermalam.",
             },
             {
                 title: "Hari 3: SAMOSIR – PARAPAT – MEDAN",
-                image: "assets/images/day-3-danatu-toba.jfif",
+                image: "assets/images/day-3-danatu-toba.jpg",
                 description: "Setelah sarapan pagi dan menikmati suasana tenang terakhir di tepi Danau Toba, Anda bersiap untuk proses check-out dan menyeberang kembali menggunakan kapal menuju Pelabuhan Parapat. Perjalanan darat dilanjutkan kembali menuju Kota Medan dengan singgah sejenak di toko oleh-oleh legendaris di Pematangsiantar seperti Toko Paten serta pusat kuliner khas Medan untuk membeli Bika Ambon dan Bolu Meranti, sebelum akhirnya diantar menuju Bandara Internasional Kualanamu atau titik pengantaran di Kota Medan.",
             },
         ],
@@ -270,7 +270,7 @@ const destinations = {
     bunaken: {
         name: "Bunaken",
         location: "Sulawesi Utara",
-        image: "assets/images/bunaken-island.jfif",
+        image: "assets/images/bunaken-island.jpg",
                 duration: "3 Hari 2 Malam",
         price: 4600000,
         itinerary: [
@@ -281,12 +281,12 @@ const destinations = {
             },
             {
                 title: "Hari 2: TAMAN LAUT BUNAKEN – PULAU SILADEN",
-                image: "assets/images/day-2-bunaken.jfif",
+                image: "assets/images/day-2-bunaken.jpg",
                 description: "Setelah sarapan pagi di penginapan, Anda diajak menaiki perahu wisata untuk menjelajahi keindahan bawah laut Taman Nasional Bunaken yang mendunia dengan formasi dinding karang vertikal (underwater great walls) dan ribuan spesies ikan tropis berwarna-warni. Anda dapat menikmati aktivitas snorkeling di beberapa titik taman laut terbaik yang aman bersama pemandu lokal berpengalaman. Pada siang hari, perjalanan dilanjutkan singgah ke Pulau Siladen yang mungil dan tenang untuk makan siang serta bersantai di tepi pantai sebelum kembali ke penginapan pada sore hari.",
             },
             {
                 title: "Hari 3: BUNAKEN – MANADO – KEPULANGAN",
-                image: "assets/images/day-3-bunaken.jfif",
+                image: "assets/images/day-3-bunaken.jpg",
                 description: "Setelah sarapan dan menikmati udara segar pagi hari di tepi pantai Pulau Bunaken, Anda bersiap untuk proses check-out dan menyeberang kembali menuju pelabuhan di Kota Manado. Setibanya di daratan utama, Anda memiliki waktu luang untuk singgah di pusat oleh-oleh khas Sulawesi Utara seperti klappertaart lembut, manisan pala, dan sambal roa sebelum akhirnya diantar menuju Bandara Sam Ratulangi untuk penerbangan kembali ke kota asal.",
             },
         ],

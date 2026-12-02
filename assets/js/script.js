@@ -74,9 +74,9 @@ const packages = {
     "labuan-bajo": { name: "Labuan Bajo", duration: "3 Hari 2 Malam", price: 3950000, image: "assets/images/labuan-bajo-beach.jpg", description: "Berlayar ke Pulau Padar, Pink Beach, dan habitat Komodo.", route: "Kelor → Padar → Pink Beach → Pulau Komodo → Kanawa" },
     yogyakarta: { name: "Yogyakarta", duration: "3 Hari 2 Malam", price: 3200000, image: "assets/images/yogyakarta-prambanan-temple.jpg", description: "Temukan candi bersejarah, suasana keraton, dan Malioboro.", route: "Borobudur → Prambanan → Keraton → Malioboro" },
     lombok: { name: "Lombok", duration: "4 Hari 3 Malam", price: 3500000, image: "assets/images/mount-lombok.jpg", description: "Jelajahi pantai Mandalika, budaya Sasak, dan Gili yang memikat.", route: "Mandalika → Desa Sade → Gili Trawangan → Senggigi" },
-    wakatobi: { name: "Wakatobi", duration: "4 Hari 3 Malam", price: 6800000, image: "assets/images/wakatobi-island.jfif", description: "Rasakan snorkeling dan keindahan terumbu karang kelas dunia.", route: "Wangi-Wangi → Tomia → Hoga → Desa Bajo Mola" },
+    wakatobi: { name: "Wakatobi", duration: "4 Hari 3 Malam", price: 6800000, image: "assets/images/day-1-wakatobi.jpg", description: "Rasakan snorkeling dan keindahan terumbu karang kelas dunia.", route: "Wangi-Wangi → Tomia → Hoga → Desa Bajo Mola" },
     "danau-toba": { name: "Danau Toba", duration: "3 Hari 2 Malam", price: 4200000, image: "assets/images/mount-danau-toba.jpg", description: "Nikmati panorama danau vulkanik dan budaya Pulau Samosir.", route: "Parapat → Tomok → Ambarita → Simanindo" },
-    bunaken: { name: "Bunaken", duration: "3 Hari 2 Malam", price: 4600000, image: "assets/images/bunaken-island.jfif", description: "Jelajahi surga bawah laut dengan terumbu karang yang kaya.", route: "Manado → Bunaken → Siladen → Pantai Liang" },
+    bunaken: { name: "Bunaken", duration: "3 Hari 2 Malam", price: 4600000, image: "assets/images/bunaken-island.jpg", description: "Jelajahi surga bawah laut dengan terumbu karang yang kaya.", route: "Manado → Bunaken → Siladen → Pantai Liang" },
 };
 
 const bookingModalElement = document.querySelector("#paket");
@@ -370,8 +370,8 @@ function initializePackageSwiper() {
                     slidesPerGroup: 2,
                 },
                 992: {
-                    slidesPerView: 4,
-                    slidesPerGroup: 4,
+                    slidesPerView: 3,
+                    slidesPerGroup: 3,
                 },
             },
             pagination: {
@@ -488,6 +488,10 @@ bookingForm.addEventListener("submit", (event) => {
     document.querySelector("#invoice-duration").textContent = selectedPackage.duration;
     document.querySelector("#invoice-people").textContent = `${people} orang`;
     document.querySelector("#invoice-fare-people").textContent = `${people} orang`;
+    const bookingMessage = document.querySelector("#booking-message").value.trim();
+    const invoiceMessage = document.querySelector("#invoice-message");
+    invoiceMessage.querySelector(".ticket-customer-message-value").textContent = bookingMessage;
+    invoiceMessage.hidden = !bookingMessage;
     document.querySelector("#invoice-date").textContent = new Date(`${travelDate.value}T00:00:00`)
         .toLocaleDateString("id-ID", { dateStyle: "long" });
     document.querySelector("#invoice-unit-price").textContent = currency.format(selectedPackage.price);

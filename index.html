@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title class="document-title" id="title-web">Jelajah Nusa</title>
-    <link rel="icon" type="image/png" href="assets/images/plane-logo.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/plane-favicon.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -302,7 +302,7 @@
                 <div class="swiper-slide">
                 <article class="destination-card" data-aos="fade-up">
                     <div class="destination-image-wrap">
-                    <a class="destination-image-link" href="detail-dest.html?destinasi=wakatobi" aria-label="Lihat detail Wakatobi"><img src="assets/images/wakatobi-island.jfif" alt="Lanskap alam Wakatobi" class="destination-image" loading="lazy" /></a>
+                    <a class="destination-image-link" href="detail-dest.html?destinasi=wakatobi" aria-label="Lihat detail Wakatobi"><img src="assets/images/day-1-wakatobi.jpg" alt="Lanskap alam Wakatobi" class="destination-image" loading="lazy" /></a>
                     <span class="destination-location">SULAWESI TENGGARA</span>
                     </div>
                     <div class="destination-content">
@@ -350,7 +350,7 @@
                 <div class="swiper-slide">
                 <article class="destination-card" data-aos="fade-up">
                     <div class="destination-image-wrap">
-                    <a class="destination-image-link" href="detail-dest.html?destinasi=bunaken" aria-label="Lihat detail Bunaken"><img src="assets/images/bunaken-island.jfif" alt="Pulau Bunaken di Sulawesi Utara" class="destination-image" loading="lazy" /></a>
+                    <a class="destination-image-link" href="detail-dest.html?destinasi=bunaken" aria-label="Lihat detail Bunaken"><img src="assets/images/bunaken-island.jpg" alt="Pulau Bunaken di Sulawesi Utara" class="destination-image" loading="lazy" /></a>
                     <span class="destination-location">SULAWESI UTARA</span>
                     </div>
                     <div class="destination-content">
@@ -434,22 +434,28 @@
                                     <button type="button" class="btn btn-outline-secondary change-package-button" id="change-package-button">Ganti Paket</button>
                                 </div>
                                 <form class="booking-form" id="booking-form" novalidate>
-                                    <div class="mb-3">
-                                        <label for="customer-name" class="form-label form-field-label">Nama pemesan</label>
-                                        <input type="text" class="customer-name-input form-control form-field-input" id="customer-name" name="name" minlength="3" required autocomplete="name" aria-describedby="customer-name-help customer-name-error">
-                                        <div class="form-text" id="customer-name-help">Minimal 3 karakter.</div>
-                                        <div class="invalid-feedback" id="customer-name-error" aria-live="polite"></div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <label for="traveler-count" class="form-label form-field-label">Jumlah orang</label>
-                                        <input type="number" class="traveler-count-input form-control form-field-input" id="traveler-count" name="people" min="1" max="20" step="1" value="1" required aria-describedby="traveler-count-help traveler-count-error">
-                                        <div class="form-text" id="traveler-count-help">Pilih 1 sampai 20 orang.</div>
-                                        <div class="invalid-feedback" id="traveler-count-error" aria-live="polite"></div>
+                                    <div class="row g-3 mb-3">
+                                        <div class="col-12 col-lg-6">
+                                            <label for="customer-name" class="form-label form-field-label">Nama pemesan</label>
+                                            <input type="text" class="customer-name-input form-control form-field-input" id="customer-name" name="name" minlength="3" required autocomplete="name" aria-describedby="customer-name-help customer-name-error">
+                                            <div class="form-text" id="customer-name-help">Minimal 3 karakter.</div>
+                                            <div class="invalid-feedback" id="customer-name-error" aria-live="polite"></div>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+                                            <label for="traveler-count" class="form-label form-field-label">Jumlah orang</label>
+                                            <input type="number" class="traveler-count-input form-control form-field-input" id="traveler-count" name="people" min="1" max="20" step="1" value="1" required aria-describedby="traveler-count-help traveler-count-error">
+                                            <div class="form-text" id="traveler-count-help">Pilih 1 sampai 20 orang.</div>
+                                            <div class="invalid-feedback" id="traveler-count-error" aria-live="polite"></div>
+                                        </div>
                                     </div>
                                     <div class="mb-3">
                                         <label for="travel-date" class="form-label form-field-label">Tanggal perjalanan</label>
                                         <input type="date" class="travel-date-input form-control form-field-input" id="travel-date" name="date" required aria-describedby="travel-date-error">
                                         <div class="invalid-feedback" id="travel-date-error" aria-live="polite"></div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="booking-message" class="form-label form-field-label">Pesan (Optional)</label>
+                                        <textarea class="form-control form-field-input" id="booking-message" name="message" rows="3" maxlength="500"></textarea>
                                     </div>
                                     <button type="submit" class="btn btn-primary w-100 submit-button">Pesan</button>
                                 </form>
@@ -501,6 +507,10 @@
                                             <div class="ticket-detail">
                                                 <span class="ticket-field-label">JUMLAH PENUMPANG</span>
                                                 <strong class="ticket-field-value ticket-passenger-value" id="invoice-people"></strong>
+                                            </div>
+                                            <div class="ticket-detail ticket-customer-message" id="invoice-message" hidden>
+                                                <span class="ticket-field-label">PESAN TAMBAHAN</span>
+                                                <p class="ticket-customer-message-value"></p>
                                             </div>
                                         </div>
                                         <div class="ticket-fare">
@@ -611,8 +621,8 @@
                         <div class="col-6">
                             <h2 class="h4 mb-3">Hubungi Kami</h2>
                             <address class="footer-address">Jl. Poras No. 7, Bogor</address>
-                            <p class="mb-2"><a class="footer-link text-decoration-none" href="tel:+622518376224">(0251) 8376 224</a></p>
-                            <p class="mb-2"><a class="footer-link text-decoration-none" href="mailto:nusatravel@jelajahnusa.id">nusatravel@jelajahnusa.id</a></p>
+                            <p class="mb-2"><span class="footer-link text-decoration-none">(0251) 8376 224</span></p>
+                            <p class="mb-2"><span class="footer-link text-decoration-none">nusatravel@jelajahnusa.id</span></p>
                             <a class="footer-link text-decoration-none" href="https://www.instagram.com/jelajahnusa/" target="_blank" rel="noopener noreferrer">Instagram: @jelajahnusa</a>
                         </div>
                     </div>
